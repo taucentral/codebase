@@ -1,4 +1,4 @@
-module github.com/coevin/tau-plugins/codebase
+module github.com/taucentral/codebase
 
 go 1.25.0
 

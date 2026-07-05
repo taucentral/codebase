@@ -15,7 +15,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/coevin/tau-plugins/codebase"
+	"github.com/taucentral/codebase"
 )
 
 func main() {

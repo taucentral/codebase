@@ -16,7 +16,7 @@ does not appear in `BuiltinTools()`.
 ## Install
 
 ```sh
-go get github.com/coevin/tau-plugins/codebase
+go get github.com/taucentral/codebase
 ```
 
 ## Configure
@@ -67,7 +67,7 @@ manual refresh.
 
 ```go
 import (
-    "github.com/coevin/tau-plugins/codebase"
+    "github.com/taucentral/codebase"
     "github.com/coevin/tau/pkg/tau"
 )
 
