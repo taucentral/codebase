@@ -9,7 +9,7 @@ import (
 	"log"
 	"strings"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 )
 
 // Compile-time assertion.

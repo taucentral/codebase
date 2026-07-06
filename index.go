@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 )
 
 // metaKeyLastIndexedMtime is the codebase_meta key recording the

@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 )
 
 // Test 1 + Test 2: chunk extraction.

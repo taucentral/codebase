@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 )
 
 // newTempSQLiteStore returns a fresh SQLiteVecStore backed by a temp

@@ -32,7 +32,7 @@ package codebase
 import (
 	"fmt"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 
 	// Blank import registers the sqlite driver and the vec0 module.
 	// Even when the plugin is constructed with an external Store

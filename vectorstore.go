@@ -22,7 +22,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 
 	// Pure-Go SQLite driver. CGO-free per CLAUDE.md.
 	_ "modernc.org/sqlite"

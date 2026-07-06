@@ -3,20 +3,10 @@ module github.com/taucentral/codebase
 go 1.25.0
 
 // This plugin consumes tau as a third-party Go module dependency.
-// Plugins/headroom, plugins/sdd, and plugins/todos ship without a
-// replace directive once the tau pseudo-version they require is
-// published.
-//
-// TEMPORARY: a replace directive is active below so this plugin
-// compiles against the un-published SDK signature change
-// (ObserveResponse now takes a streamErr error parameter). Once the
-// new tau release is published, remove the replace line and bump the
-// require to the new pseudo-version — matching the precedent set by
-// plugins/memory/go.mod, plugins/audit/go.mod, and plugins/facts/go.mod.
 
 require (
-	github.com/coevin/tau v0.0.0-20260630093552-20cd8babf934
 	github.com/invopop/jsonschema v0.14.0
+	github.com/taucentral/tau v0.0.0-20260706085245-48175c6bcdf0
 	modernc.org/sqlite v1.53.0
 )
 
@@ -55,4 +45,3 @@ require (
 	modernc.org/memory v1.11.0 // indirect
 )
 
-replace github.com/coevin/tau => ../../tau

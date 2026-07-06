@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 
 	"github.com/invopop/jsonschema"
 )

@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/coevin/tau/pkg/tau"
+	"github.com/taucentral/tau/pkg/tau"
 )
 
 // Config configures the codebase plugin. Zero-value fields fall back
